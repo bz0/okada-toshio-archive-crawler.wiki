@@ -5,3 +5,11 @@ https://epbot.site/
 
 ※個人利用の範疇でお願い致します
 
+## 準備
+
+.envファイルを作成しログイン情報を設定して下さい
+
+```
+EMAIL=xxxx
+PASSWORD=xxxx
+```
