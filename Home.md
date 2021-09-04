@@ -14,3 +14,10 @@
 EMAIL=xxxx
 PASSWORD=xxxx
 ```
+
+composerインストール  
+
+```
+$ composer install
+```
+
