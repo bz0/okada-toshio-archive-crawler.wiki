@@ -29,11 +29,12 @@ $ composer install
 CREATE TABLE `articles` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `title` text NOT NULL,
-  `slug` text NOT NULL,
+  `slug` varchar(128) NOT NULL,
   `body_text` mediumtext,
   `body_html` mediumtext,
   `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
-  PRIMARY KEY (`id`)
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `articles_slug_IDX` (`slug`) USING BTREE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
